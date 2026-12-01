@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("trian")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a69f55a41afcdc58d73212ffeff026bcb5cea3a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9b97388c1cee9708d2f9107b0e220bc83713be3")]
 [assembly: System.Reflection.AssemblyProductAttribute("trian")]
 [assembly: System.Reflection.AssemblyTitleAttribute("trian")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
